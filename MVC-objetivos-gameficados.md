@@ -1,4 +1,3 @@
-# MVC objetivos gameficados
 
 ## Introdução
 ### Esse projeto tem como objetivo fornecer uma solução com o mínimo viável sobre uma demanda de um professor parceiro. A solução consistem em uma aplicação composta por uma api C# e um front-end JS que gerencia objetivos.
