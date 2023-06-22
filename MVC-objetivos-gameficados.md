@@ -29,6 +29,7 @@
 ### 3. Executar back-end
 * É necessário abrir a pasta "ApiObjGamificado" em um compilador C#;
 * Instalar as dependências do mesmo;
+* Abrir o arquivo main.js, a execução deve ser feita nesse arquivo;
 * Ao executar a aplicação rodará no local host na porta 5002 (http://localhost:5002/swagger/index.html);
 
 ### 4. Executar front-end
