@@ -34,7 +34,7 @@
 ### 4. Executar front-end
 * É necessário abrir a pasta "FrontTeste" em um compilador JS;
 * Instalar as dependências do mesmo;
-* Abrir o arquivo main.js, a execução deve ser feita nesse arquivo;
+* Abrir o arquivo main.js, a execução deve ser feita nesse arquivo via node.js;
 * Ao executar a aplicação rodará no local host na porta 5000 (http://localhost:5000);
 
 
